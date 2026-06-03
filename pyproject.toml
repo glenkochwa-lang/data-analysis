@@ -1,0 +1,14 @@
+[project]
+name = "data-analysis"
+version = "0.1.0"
+description = "Data wrangling, cleaning, and exploratory data analysis using Pandas, NumPy, and Jupyter notebooks"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas",
+    "numpy",
+    "seaborn",
+    "matplotlib",
+    "openpyxl",
+    "jupyterlab",
+]
